@@ -1,0 +1,119 @@
+.uber-button {
+  background-color: black;
+  padding: 10px 16px;
+  color: white;
+  border-radius: 8px;
+  width: auto;
+  font-size: 16px;
+  font-weight: 500;
+  border: none;
+  cursor: pointer;
+  transition: opacity 0.15s;
+  vertical-align: top;
+}
+.uber-button:hover {
+  opacity: 0.85;
+}
+
+.amazon-button {
+  background-color: #ffd814;
+  border: 1px solid #ffd814;
+  border-radius: 28px;
+  padding: 10px 16px;
+  color: black;
+  font-size: 14px;
+  cursor: pointer;
+  /* width: 93px; */
+  vertical-align: top;
+}
+.amazon-button:hover {
+  background-color: #ffce12;
+}
+.amazon-button:active {
+  background-color: rgba(0, 0, 0, 0);
+  border-radius: #ffd814;
+}
+.linkin-button,
+.linkin-button-outline {
+  padding: 10px 16px;
+  height: 32px;
+  border-radius: 28px;
+  border: #0a66c2;
+  font-size: 14px;
+  font-weight: 600;
+  transition: backgrond-color 0.15s, border 0.15s, color 0.15s;
+  cursor: pointer;
+  vertical-align: top;
+}
+.linkin-button:hover {
+  background-color: #004182;
+}
+.linkin-button {
+  background-color: rgb(10, 102, 194);
+  color: white;
+}
+.linkin-button-outline {
+  background-color: #fff;
+  color: #0a66c2;
+  /* border: 1px solid;  */
+  border-radius: #0a66c2;
+}
+.linkin-button-outline:hover {
+  color: rgb(0, 65, 130);
+  border-color: rgb(0, 65, 130);
+}
+.subscribe-button {
+  background-color: rgb(200, 22, 22);
+  border-radius: 2px;
+  border: none;
+  padding: 10px 16px;
+  color: white;
+  cursor: pointer;
+  margin-left: 20px;
+  transition: opacity 0.15s;
+  margin-right: 8px;
+  vertical-align: top;
+}
+.subscribe-button:hover {
+  opacity: 0.8;
+}
+.subscribe-button:active {
+  opacity: 0.6;
+}
+.join-button {
+  border-color: rgb(6, 95, 212);
+  background-color: white;
+  color: rgb(6, 95, 212);
+  border-style: solid;
+  border-radius: 2px;
+  border-width: 1px;
+  cursor: pointer;
+  transition: background-color 0.15s, color 0.15s;
+  padding: 9px 16px;
+  vertical-align: top;
+}
+.join-button:hover {
+  background-color: rgb(6, 95, 212);
+  color: white;
+}
+.join-button:active {
+  opacity: 0.7;
+}
+.tweet-button {
+  padding: 10px 16px;
+  border-radius: 18px;
+  color: white;
+  background-color: rgb(29, 155, 240);
+  border: none;
+  font-size: 15px;
+  cursor: pointer;
+  transition: box-shadow 0.15s;
+  font-weight: 700;
+  vertical-align: top;
+}
+.tweet-button:hover {
+  box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.15);
+}
+.tweet-button:active {
+  opacity: 0.7;
+}

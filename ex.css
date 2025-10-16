@@ -1,0 +1,102 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: "Roboto";
+}
+.search-input {
+  margin: 20px;
+  font-size: 18px;
+  padding: 10px;
+  border: 1px solid rgb(128, 128, 128);
+  border-radius: 8px;
+}
+.google-input {
+  font-size: 16px;
+  border-radius: 32px;
+  width: 500px;
+  padding: 15px 20px;
+  border: none;
+  box-shadow: 2px 2px 10px rgb(190, 190, 190);
+}
+.google-input:focus {
+  outline: none;
+  border: none;
+}
+.btn-link-in {
+  background-color: rgb(10, 102, 194);
+  color: white;
+  padding: 18px 130px;
+  border-radius: 36px;
+  border: none;
+  font-size: 18px;
+  transition: background-color 0.15s;
+  cursor: pointer;
+}
+.btn-link-in:hover {
+  background-color: #004182;
+}
+.btn-link-in:active {
+  opacity: 0.7;
+}
+.link-in-div {
+  margin: 20px;
+}
+.label-link-in {
+  display: block;
+  font-size: 14px;
+  color: rgb(96, 96, 96);
+  margin: 5px 0px;
+}
+.input-link-in {
+  padding: 5px 10px;
+  font-size: 16px;
+  border: 1px solid rgb(96, 96, 96);
+
+  width: 350px;
+  border-radius: 4px;
+}
+.link-in-label {
+  color: rgb(96, 96, 96);
+  font-size: 14px;
+  margin: 20px 0px;
+}
+.comment {
+  width: 800px;
+  margin: 20px auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+}
+.profile-img {
+  width: 60px;
+  height: 60px;
+  background-size: cover; /* fills the circle */
+  background-position: center; /* centers the image */
+  background-repeat: no-repeat;
+  border-radius: 50%;
+}
+.tweet-input {
+  font-size: 20px;
+  border: none;
+  padding: 10px 0px;
+}
+.tweet-input:focus {
+  outline: none;
+}
+.tweet-btn {
+  background-color: #0d6efd;
+  color: #fff;
+  padding: 10px 20px;
+  border-radius: 20px;
+  border: none;
+  transition: background-color 0.15s;
+}
+.tweet-btn:hover {
+  background-color: #004182;
+}
+.tweet-btn:active {
+  /* background-color: ; */
+  opacity: 0.8;
+}
